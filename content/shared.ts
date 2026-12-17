@@ -12,5 +12,5 @@ export const shared = {
   },
 } as const;
 
-/** Route of each locale. English sits at the root because the English CV and the GitHub profile link there. */
-export const localePath = { en: "/", pt: "/pt" } as const;
+/** Route of each locale. Portuguese sits at the root; English lives at /en (with /pt redirecting to /). */
+export const localePath = { pt: "/", en: "/en" } as const;

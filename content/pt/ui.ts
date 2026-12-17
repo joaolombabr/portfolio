@@ -43,13 +43,13 @@ export const ui: Ui = {
   },
   contact: {
     eyebrow: "Contato",
-    titleLead: "Precisa de alguém para construir — ou consertar — uma automação com IA que lida com",
-    titleAccent: "dinheiro de verdade?",
-    body: "Aberto a vagas de Engenheiro de Automação com IA, Engenheiro de IA e integrações — CLT, PJ ou contrato internacional.",
+    titleLead: "Precisa de alguém para construir — ou evoluir — sistemas, APIs e automações com IA em",
+    titleAccent: "produção?",
+    body: "Aberto a oportunidades remotas como Desenvolvedor Full Stack, Backend ou Engenheiro de IA Aplicada — foco em PJ no Brasil (também avalio CLT ou contratos internacionais).",
     terms: [
       "Remoto de Cachoeira, BA · UTC-3",
-      "CNPJ ativo · emito nota no Brasil e fatura em dólar",
-      "Inglês: confortável em reunião ao vivo",
+      "CNPJ ativo · emito nota fiscal no Brasil",
+      "Inglês avançado · confortável em reunião ao vivo",
     ],
     email: "Enviar e-mail",
   },

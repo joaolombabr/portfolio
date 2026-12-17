@@ -2,16 +2,20 @@ import type { StackCategory } from "@/types/content";
 
 export const stack: StackCategory[] = [
   {
-    label: "IA & automação",
-    items: ["n8n", "OpenAI API (tool calling)", "Claude API", "LangChain", "RAG / pgvector", "MCP", "Agent evals", "Prompt engineering", "Pipefy"],
+    label: "Back-end & APIs",
+    items: ["TypeScript", "Node.js", "Python", "FastAPI", "Django", "Express", "Java / Spring Boot", "REST", "Webhooks", "JWT / OAuth"],
   },
   {
-    label: "Back-end & APIs",
-    items: ["Python", "FastAPI", "Django", "Node.js", "Express", "Java / Spring Boot", "REST", "Webhooks", "JWT / OAuth"],
+    label: "Front-end",
+    items: ["React", "Next.js", "TypeScript", "Tailwind CSS"],
   },
   {
     label: "Dados",
-    items: ["SQL", "PostgreSQL", "MySQL", "MongoDB", "Redis", "Power BI"],
+    items: ["PostgreSQL", "Prisma", "Redis", "SQL", "MySQL", "MongoDB", "Power BI"],
+  },
+  {
+    label: "IA & automação",
+    items: ["n8n", "OpenAI API (tool calling)", "Claude API", "LangChain", "RAG / pgvector", "MCP", "Agent evals", "Prompt engineering", "Pipefy"],
   },
   {
     label: "Infra & DevOps",
@@ -19,10 +23,6 @@ export const stack: StackCategory[] = [
   },
   {
     label: "Testes & qualidade",
-    items: ["Pytest", "JUnit", "Jest", "Ruff", "Postman", "Code review"],
-  },
-  {
-    label: "Front-end",
-    items: ["React", "Next.js", "TypeScript", "Tailwind CSS"],
+    items: ["Pytest", "Jest", "JUnit", "Ruff", "Postman", "Code review"],
   },
 ];

@@ -43,7 +43,7 @@ export const caseStudies: CaseStudy[] = [
       "An LLM agent that creates real orders, with deterministic code guards that contain the model's own failure modes.",
     status: "production",
     metrics: [
-      { value: "~100", label: "orders every two days" },
+      { value: "100", label: "orders every two days (avg.)" },
       { value: "12", label: "guards, each from a real incident" },
       { value: "3 + 1", label: "specialist agents + one validator voice" },
     ],
@@ -52,6 +52,7 @@ export const caseStudies: CaseStudy[] = [
     solution:
       "A multi-agent system in n8n: a thin orchestrator that routes through deterministic gates, domain specialists (orders, support, after-sales) with their own tools, and a final Validator that rewrites every reply in one voice. Logic lives in the specialist and voice lives in the Validator, so tuning tone never risks breaking order logic. Between the model and the vendor API sits a layer of code guards.",
     impact: [
+      "16 n8n workflows with Redis state and on-demand menu lookup (cutting roughly 15k repeated characters per LLM call), plus 1,492 automated test cases across 22 suites against a mock API — raising accuracy on a tricky fix from 691/894 to 894/894 with zero regressions.",
       "Twelve deterministic guards, each born from a production incident — all rejecting with an actionable instruction for the agent, not an error code it would paraphrase badly to the customer.",
       "Root-caused invalid product IDs: the vendor API exposed an undocumented internal field with the same numeric shape as real IDs. Two prompt fixes had already failed; the fix was a code guard.",
       "Found a silent failure that had existed for months — one flow branch never wired — by auditing connections after every other hypothesis was ruled out with evidence.",

@@ -43,13 +43,13 @@ export const ui: Ui = {
   },
   contact: {
     eyebrow: "Contact",
-    titleLead: "Need someone to build — or fix — an AI automation that touches",
-    titleAccent: "real money?",
-    body: "Open to AI Automation Engineer, AI Engineer and integration roles — full-time or contract.",
+    titleLead: "Need someone to build — or harden — SaaS systems, APIs, or AI automations that run in",
+    titleAccent: "production?",
+    body: "Open to remote Full-Stack, Backend, and Applied AI Engineering roles — PJ (Brazil) and international contracts.",
     terms: [
       "Remote from Bahia, Brazil · UTC-3, overlaps US and EU hours",
-      "Registered business entity · invoices in USD",
-      "English: comfortable in live meetings",
+      "Registered CNPJ (Brazil) · available for local PJ and global contracts",
+      "Advanced English · comfortable in live meetings",
     ],
     email: "Send an email",
   },

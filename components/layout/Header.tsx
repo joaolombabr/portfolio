@@ -53,9 +53,11 @@ export function Header({ content }: { content: Content }) {
             href={localePath[otherLocale]}
             hrefLang={otherLocale === "pt" ? "pt-BR" : "en"}
             aria-label={ui.switchLocale.ariaLabel}
-            className="relative z-[60] grid size-10 place-items-center rounded-full border border-border bg-white/70 font-mono text-xs text-foreground-muted transition-colors hover:border-accent hover:text-accent-strong"
+            className="relative z-[60] inline-flex h-10 items-center gap-1.5 rounded-full border border-border bg-white/85 px-3.5 font-mono text-xs transition-colors hover:border-accent"
           >
-            {ui.switchLocale.label}
+            <span className={locale === "pt" ? "font-bold text-accent-strong" : "text-foreground-muted"}>PT</span>
+            <span aria-hidden className="text-border">|</span>
+            <span className={locale === "en" ? "font-bold text-accent-strong" : "text-foreground-muted"}>EN</span>
           </a>
           <a
             href="#contact"

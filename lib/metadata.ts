@@ -16,7 +16,7 @@ export function buildMetadata(locale: Locale): Metadata {
     authors: [{ name: shared.name, url: shared.url }],
     alternates: {
       canonical: localePath[locale],
-      languages: { en: localePath.en, "pt-BR": localePath.pt, "x-default": localePath.en },
+      languages: { en: localePath.en, "pt-BR": localePath.pt, "x-default": localePath.pt },
     },
     openGraph: {
       type: "profile",

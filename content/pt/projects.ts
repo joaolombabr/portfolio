@@ -43,7 +43,7 @@ export const caseStudies: CaseStudy[] = [
       "Um agente de IA que cria pedidos reais, com travas determinísticas em código para conter as falhas do próprio modelo.",
     status: "production",
     metrics: [
-      { value: "~100", label: "pedidos a cada dois dias" },
+      { value: "100", label: "pedidos a cada dois dias (média)" },
       { value: "12", label: "travas, cada uma de um incidente real" },
       { value: "3 + 1", label: "agentes especialistas + um validador de voz" },
     ],
@@ -52,6 +52,7 @@ export const caseStudies: CaseStudy[] = [
     solution:
       "Um sistema multi-agente em n8n: um orquestrador fino que roteia por gates determinísticos, especialistas por domínio (pedidos, atendimento, pós-venda) com ferramentas próprias, e um Validador final que reescreve toda saída numa voz única. A lógica mora no especialista e a voz mora no Validador, então mexer no tom nunca arrisca quebrar a lógica de pedido. Entre o modelo e a API do fornecedor fica uma camada de travas em código.",
     impact: [
+      "16 workflows n8n com estado em Redis e menu consultado sob demanda (eliminando cerca de 15 mil caracteres repetidos por chamada ao modelo), além de 1.492 casos de teste automatizados em 22 suítes contra API simulada — em uma correção difícil, o acerto subiu de 691/894 para 894/894 sem regressões.",
       "Doze travas determinísticas, cada uma nascida de um incidente em produção — todas rejeitando com uma instrução acionável para o agente, não com um código de erro que ele parafrasearia mal para o cliente.",
       "Causa raiz de IDs de produto inválidos: a API do fornecedor expunha um campo interno não documentado com o mesmo formato numérico dos IDs reais. Duas correções de prompt já tinham falhado; a solução foi uma trava em código.",
       "Encontrei uma falha silenciosa que existia havia meses — uma ramificação de fluxo nunca conectada — auditando as conexões depois de descartar todas as outras hipóteses com evidência.",
